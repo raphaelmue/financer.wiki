@@ -81,11 +81,11 @@ services:
         ports:
             - 3000:3000
         environment:
-            DB_DIALECT=org.hibernate.dialect.MariaDBDialect
-            DB_DRIVER=org.mariadb.jdbc.Driver
-            DB_URL=mariadb://localhost:3306/financer
-            DB_USER=root
-            DB_PASSWORD=password
+            DB_DIALECT: org.hibernate.dialect.MariaDBDialect
+            DB_DRIVER: org.mariadb.jdbc.Driver
+            DB_URL: mariadb://localhost:3306/financer
+            DB_USER: root
+            DB_PASSWORD: password
 
     mariadb:
         image: mariadb:latest
@@ -93,6 +93,6 @@ services:
         ports:
             - 3306:3306
         environment:
-            MYSQL_ROOT_PASSWORD=password
-            MYSQL_DATABASE=financer
+            MYSQL_ROOT_PASSWORD: password
+            MYSQL_DATABASE: financer
 ```
