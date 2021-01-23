@@ -83,7 +83,7 @@ services:
         environment:
             DB_DIALECT: org.hibernate.dialect.MariaDBDialect
             DB_DRIVER: org.mariadb.jdbc.Driver
-            DB_URL: mariadb://localhost:3306/financer
+            DB_URL: mariadb://financer_db:3306/financer
             DB_USER: root
             DB_PASSWORD: password
 
