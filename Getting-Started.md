@@ -62,11 +62,11 @@ Financer supports two types of databases:
 ```yaml
 ...
         environment:
-            DB_DIALECT=org.hibernate.dialect.MariaDBDialect
-            DB_DRIVER=org.mariadb.jdbc.Driver
-            DB_URL=mariadb://localhost:3306/financer
-            DB_USER=user
-            DB_PASSWORD=password
+            DB_DIALECT: org.hibernate.dialect.MariaDBDialect
+            DB_DRIVER: org.mariadb.jdbc.Driver
+            DB_URL: mariadb://localhost:3306/financer
+            DB_USER: user
+            DB_PASSWORD: password
 ...
 ```
 
